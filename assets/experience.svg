@@ -9,8 +9,8 @@
   </style>
 
   <line x1="48" y1="30" x2="952" y2="30" stroke="var(--rule)"/>
-  <text fill="var(--muted)" class="mono" x="48" y="18" font-size="11" letter-spacing="3.5">EXPERIENCE</text>
+  <text fill="var(--muted)" class="mono" x="48" y="18" font-size="13" letter-spacing="3.5">EXPERIENCE</text>
 
-  <text class="mono pop p1" fill="var(--bone)" x="48" y="70" font-size="13">independent developer · building personal projects across Rust, TS, and AI</text>
-  <text class="mono pop p2" fill="var(--muted)" x="48" y="100" font-size="12">open to internships · freelance · collaboration · new grad roles</text>
+  <text class="mono pop p1" fill="var(--bone)" x="48" y="70" font-size="15">independent developer · building personal projects across Rust, TS, and AI</text>
+  <text class="mono pop p2" fill="var(--muted)" x="48" y="100" font-size="14">open to internships · freelance · collaboration · new grad roles</text>
 </svg>

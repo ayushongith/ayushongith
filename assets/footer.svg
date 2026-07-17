@@ -8,9 +8,9 @@
   </style>
   <line x1="48" y1="30" x2="952" y2="30" stroke="var(--rule)"/>
   <g class="f">
-    <text class="mono" fill="var(--muted)" x="48" y="62" font-size="11" letter-spacing="3.5">AYUSH.SYS — BUILDING IN PUBLIC</text>
-    <text class="mono" fill="var(--accent)" x="48" y="86" font-size="12" letter-spacing="1">always building · always learning — reach out for collaboration</text>
-    <text class="mono" fill="var(--muted)" x="952" y="86" font-size="11" letter-spacing="2" text-anchor="end">ayushongith</text>
-    <text class="mono" fill="var(--bone)" x="48" y="110" font-size="10" letter-spacing="2">open to freelance · collaboration · new grad roles</text>
+    <text class="mono" fill="var(--muted)" x="48" y="62" font-size="13" letter-spacing="3.5">AYUSH.SYS — BUILDING IN PUBLIC</text>
+    <text class="mono" fill="var(--accent)" x="48" y="86" font-size="14" letter-spacing="1">always building · always learning — reach out for collaboration</text>
+    <text class="mono" fill="var(--muted)" x="952" y="86" font-size="13" letter-spacing="2" text-anchor="end">ayushongith</text>
+    <text class="mono" fill="var(--bone)" x="48" y="110" font-size="11.5" letter-spacing="2">open to freelance · collaboration · new grad roles</text>
   </g>
 </svg>
