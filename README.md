@@ -1,7 +1,6 @@
 ![Ayush Verma — Full-Stack and Rust Developer](assets/header.svg)
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-000000?style=flat-square&logoColor=ffffff)](https://ayushongith.github.io)
-[![Résumé](https://img.shields.io/badge/RESUME-000000?style=flat-square&logo=adobeacrobatreader&logoColor=ffffff)](https://sharann.dev/Resume.pdf)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-000000?style=flat-square&logoColor=ffffff)](https://github.com/ayushongith)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-000000?style=flat-square&logo=linkedin&logoColor=ffffff)](https://linkedin.com/in/ayushongith)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=ffffff)](https://x.com/ayushongith)
 [![Email](https://img.shields.io/badge/EMAIL-000000?style=flat-square&logo=gmail&logoColor=ffffff)](mailto:ayushverma@email.com)
@@ -18,9 +17,9 @@
 ![04 — telemetry](assets/s04.svg)
 ![Development telemetry](assets/telemetry.svg)
 
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=ayushongith&show_icons=true&bg_color=00000000&border_color=000000&text_color=000000&icon_color=000000&title_color=000000&hide_title=true)
+![GitHub statistics](https://github-readme-stats.vercel.app/api?username=ayushongith&show_icons=true&theme=dark&bg_color=00000000&hide_title=true)
 
-![GitHub contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=ayushongith&bg_color=00000000&color=000000&line=000000&point=000000&area=true&hide_border=true&radius=0&custom_title=CONTRIBUTION%20TELEMETRY)
+![GitHub contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=ayushongith&theme=github-dark&bg_color=00000000&hide_border=true&radius=0&custom_title=CONTRIBUTION%20TELEMETRY)
 
 ![05 — the route](assets/s05.svg)
 ![Development timeline](assets/timeline.svg)
