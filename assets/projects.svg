@@ -1,0 +1,13 @@
+<svg viewBox="0 0 1000 60" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="12 projects and counting">
+  <style>
+    :root { --bone: #444444; --muted: #888888; --accent: #555555; }
+    @media (prefers-color-scheme: dark) { :root { --bone: #DDDDDD; --muted: #777777; --accent: #AAAAAA; } }
+    .mono { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .f { opacity: 0; animation: f .8s ease .1s forwards; } @keyframes f { to { opacity: 1; } }
+  </style>
+  <g class="f">
+    <text class="mono" fill="var(--bone)" x="48" y="36" font-size="28">12</text>
+    <text class="mono" fill="var(--muted)" x="90" y="36" font-size="14" letter-spacing="2">public repositories · counting</text>
+    <text class="mono" fill="var(--accent)" x="952" y="36" font-size="11" letter-spacing="2" text-anchor="end">Rust · TS · Python · JS · C</text>
+  </g>
+</svg>

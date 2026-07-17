@@ -1,0 +1,16 @@
+<svg viewBox="0 0 1000 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer status">
+  <style>
+    :root { --rule: #C0C0C0; --muted: #888888; --accent: #555555; --bone: #444444; }
+    @media (prefers-color-scheme: dark) { :root { --rule: #444444; --muted: #777777; --accent: #AAAAAA; --bone: #DDDDDD; } }
+    .mono { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .f { opacity: 0; animation: f .8s ease .1s forwards; } @keyframes f { to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .f { animation: none; opacity: 1; } }
+  </style>
+  <line x1="48" y1="30" x2="952" y2="30" stroke="var(--rule)"/>
+  <g class="f">
+    <text class="mono" fill="var(--muted)" x="48" y="62" font-size="11" letter-spacing="3.5">AYUSH.SYS — BUILDING IN PUBLIC</text>
+    <text class="mono" fill="var(--accent)" x="48" y="86" font-size="12" letter-spacing="1">always building · always learning — reach out for collaboration</text>
+    <text class="mono" fill="var(--muted)" x="952" y="86" font-size="11" letter-spacing="2" text-anchor="end">ayushongith</text>
+    <text class="mono" fill="var(--bone)" x="48" y="110" font-size="10" letter-spacing="2">open to freelance · collaboration · new grad roles</text>
+  </g>
+</svg>
